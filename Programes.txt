@@ -1,0 +1,107 @@
+1.PALINDROME
+
+text = input("Enter a string: ")
+
+reversed_text = "" 
+for ch in text: 
+    reversed_text = ch + reversed_text 
+if text == reversed_text: 
+    print("It is a palindrome") 
+else: 
+    print("It is not a palindrome")
+
+
+2.REVERSED STRING
+
+text = input("Enter a string: ") 
+
+reversed_text = "" 
+for ch in text:
+    reversed_text = ch + reversed_text 
+
+print("Reversed string:", reversed_text)
+
+
+3.NON REPEATED
+
+numbers = [4, 5, 1, 2, 5, 4, 3, 2] 
+
+last_unique = None 
+for item in numbers: 
+    count = 0 
+    for other in numbers: 
+        if item == other: 
+            count = count + 1 
+    if count == 1: 
+        last_unique = item   
+
+if last_unique == None: 
+    print("No unique element found") 
+else: 
+    print("Last unique element:", last_unique)
+
+
+
+5.DUPLICATE ELEMENTS
+
+numbers = [1, 2, 2, 3, 4, 4, 5, 1] 
+result = [] 
+
+for item in numbers: 
+   found = False 
+   for r in result: 
+       if r == item: 
+           found = True 
+
+if found == False: 
+    result = result + [item] 
+
+print("Original list:", numbers) 
+print("Without duplicates:", result)
+
+
+
+6.FREQUENCY OF CHARACTER
+
+text = input("Enter a string: ") 
+frequency = {} 
+
+for ch in text: 
+    if ch in frequency: 
+        frequency[ch] = frequency[ch] + 1 
+else: 
+    frequency[ch] = 1 
+
+for ch in frequency: 
+    print(ch, ":", frequency[ch])
+
+
+
+7.COMMON ELEMENTS IN LIST
+
+list1 = [1, 2, 3, 4, 5] 
+list2 = [4, 5, 6, 7, 8] 
+common = [] 
+
+for a in list1:    
+   for b in list2:
+        if a == b:
+            already_added = False
+            for c in common:
+                if c == a:
+                    already_added = True
+            if already_added == False:
+                common = common + [a] 
+
+print("Common elements:", common)
+
+
+
+8.MULTIPLICATION
+
+number = int(input("Enter a number: ")) 
+
+for i in range(1, 11): 
+    print(number, "x", i, "=", number * i)
+
+
